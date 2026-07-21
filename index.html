@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- اضافه کردن Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+   <div class="container">
+    <h1>Todo App</h1>
+
+    <input id="todoInput" type="text" placeholder="کار جدید را وارد کنید">
+
+    <button id="addBtn">اضافه کن</button>
+
+    <input id="searchInput" type="text" placeholder="جستجو...">
+
+    <div class="filters">
+        <button id="allBtn">همه</button>
+        <button id="doneBtn">انجام شده</button>
+        <button id="activeBtn">انجام نشده</button>
+    </div>
+
+    <ul id="todoList"></ul>
+</div>
+
+    <script src="./src/components/app.js" type="module"></script>
+</body>
+
+</html>

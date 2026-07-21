@@ -1,0 +1,163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Tahoma, sans-serif;
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 520px;
+
+    background: #fff;
+    border-radius: 18px;
+    padding: 25px;
+
+    box-shadow: 0 15px 40px rgba(0,0,0,.2);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+
+    margin-bottom: 15px;
+
+    border: 2px solid #ddd;
+    border-radius: 10px;
+
+    outline: none;
+
+    font-size: 16px;
+
+    transition: .3s;
+}
+
+input:focus {
+    border-color: #4f46e5;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: .25s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(.96);
+}
+
+#addBtn {
+    width: 100%;
+    padding: 12px;
+
+    background: #4f46e5;
+    color: white;
+
+    font-size: 16px;
+
+    margin-bottom: 15px;
+}
+
+#addBtn:hover {
+    background: #4338ca;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.filters button {
+    flex: 1;
+    padding: 10px;
+
+    background: #eee;
+}
+
+.filters button:hover {
+    background: #4f46e5;
+    color: white;
+}
+
+#todoList {
+    list-style: none;
+}
+
+#todoList li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 14px;
+    margin-bottom: 12px;
+
+    border-radius: 10px;
+
+    background: #f7f7f7;
+
+    transition: .3s;
+}
+
+#todoList li:hover {
+    background: #efefef;
+}
+
+#todoList span {
+    flex: 1;
+    cursor: pointer;
+}
+
+.done {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.edit-btn {
+    background: #0ea5e9;
+    color: white;
+    padding: 8px 12px;
+    margin-left: 8px;
+}
+
+.edit-btn:hover {
+    background: #0284c7;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+    padding: 8px 12px;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}
+
+.empty-state {
+    text-align: center;
+    color: #888;
+    padding: 30px;
+}
